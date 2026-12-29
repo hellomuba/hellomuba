@@ -8,7 +8,18 @@ Based in **Lagos, Nigeria**. Open to international remote engineering roles, tec
 
 [Portfolio](https://hellomuba.github.io/) · [Engineering notes](https://hellomuba.github.io/blog/) · [LinkedIn](https://linkedin.com/in/mubarak-ibrahim1) · [Email](mailto:mubastudio@gmail.com)
 
-## Selected systems
+## Featured public engineering
+
+| Repository | What to inspect | Status |
+| --- | --- | --- |
+| [AegisRAG](https://github.com/hellomuba/cspro-secure-rag) | Tenant-scoped retrieval, FastAPI, local LLMs, injection checks, grounded citations, adversarial tests and Docker | Runnable assessment project; synthetic data only |
+| [OpenTrust AI](https://github.com/hellomuba/opentrust-ai) | Agent permission boundaries, threat model and evaluation design | Pre-prototype; implementation planned |
+| [Sentiment analysis](https://github.com/hellomuba/Amazon_review_sentiment_analysis) | Python/Flask integration with multiple model providers | Prototype; evaluation methodology needs further validation |
+| [Engineering portfolio](https://github.com/hellomuba/hellomuba.github.io) | Architecture walkthroughs, technical writing and case studies | GitHub Pages |
+
+AegisRAG's [verification notes](https://github.com/hellomuba/cspro-secure-rag#9-verified-status) document the original local test and inference runs, with hardware details and limitations. They are historical results, not a claim that every later revision has been independently verified.
+
+## Selected production systems
 
 | Project | Engineering focus | Public evidence |
 | --- | --- | --- |
