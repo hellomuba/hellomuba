@@ -13,7 +13,7 @@ Based in **Lagos, Nigeria**. Open to international remote engineering roles, tec
 | Repository | What to inspect | Status |
 | --- | --- | --- |
 | [AegisRAG](https://github.com/hellomuba/cspro-secure-rag) | Tenant-scoped retrieval, FastAPI, local LLMs, injection checks, grounded citations, adversarial tests and Docker | Runnable assessment project; synthetic data only |
-| [OpenTrust AI](https://github.com/hellomuba/opentrust-ai) | Agent permission boundaries, threat model and evaluation design | Pre-prototype; implementation planned |
+| [OpenTrust AI](https://github.com/hellomuba/opentrust-ai) | Tool-boundary checks, deterministic agent simulation, JSON findings and negative-control regression tests | Runnable synthetic MVP; real-model adapters planned |
 | [Sentiment analysis](https://github.com/hellomuba/Amazon_review_sentiment_analysis) | Python/Flask integration with multiple model providers | Prototype; evaluation methodology needs further validation |
 | [Engineering portfolio](https://github.com/hellomuba/hellomuba.github.io) | Architecture walkthroughs, technical writing and case studies | GitHub Pages |
 
@@ -27,9 +27,9 @@ AegisRAG's [verification notes](https://github.com/hellomuba/cspro-secure-rag#9-
 | **Spidify** | Identity verification, document intelligence, stateful orchestration, liveness integration, and signed webhooks | [Case study](https://hellomuba.github.io/projects/spidify.html) |
 | **Diogenes the Dog** | Agent-assisted prospect research, enrichment, qualification, and CRM workflows | [Case study](https://hellomuba.github.io/projects/diogenes.html) |
 | **Find Your Fit** | Shopify sizing guidance, configurable recommendation rules, and production integration | [Case study](https://hellomuba.github.io/projects/find-your-fit.html) |
-| **OpenTrust AI** | Open-source security tests for autonomous agents, with synthetic fixtures and permission-boundary checks planned | [Repository](https://github.com/hellomuba/opentrust-ai) |
+| **OpenTrust AI** | Open-source synthetic permission-boundary tests and structured audit evidence | [Repository](https://github.com/hellomuba/opentrust-ai) |
 
-**OpenTrust AI status:** Pre-prototype. Threat-model and MVP documentation exist, but the executable test harness and security reports are not yet implemented.
+**OpenTrust AI status:** Runnable local synthetic MVP. Six automated tests and eight fixture scenarios passed locally; CI passed across Python 3.10–3.13. Real-model evaluation and framework adapters remain future work.
 
 Client and employer systems are described through approved high-level engineering summaries rather than private source code or sensitive operational data.
 
