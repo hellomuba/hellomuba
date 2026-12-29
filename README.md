@@ -14,6 +14,7 @@ Based in **Lagos, Nigeria**. Open to international remote engineering roles, tec
 | --- | --- | --- |
 | [AegisRAG](https://github.com/hellomuba/cspro-secure-rag) | Tenant-scoped retrieval, FastAPI, local LLMs, injection checks, grounded citations, adversarial tests and Docker | Runnable assessment project; synthetic data only |
 | [OpenTrust AI](https://github.com/hellomuba/opentrust-ai) | Tool-boundary checks, deterministic agent simulation, JSON findings and negative-control regression tests | Runnable synthetic MVP; real-model adapters planned |
+| [Agent Reliability Lab](https://github.com/hellomuba/agent-reliability-lab) | Agent task evaluation, state-based grading, fault injection, idempotency, regression gates and benchmark reports | Runnable synthetic benchmark; reference 13/13, negative control 4/13; 14 automated tests |
 | [Sentiment analysis](https://github.com/hellomuba/Amazon_review_sentiment_analysis) | Python/Flask integration with multiple model providers | Prototype; evaluation methodology needs further validation |
 | [Engineering portfolio](https://github.com/hellomuba/hellomuba.github.io) | Architecture walkthroughs, technical writing and case studies | GitHub Pages |
 
